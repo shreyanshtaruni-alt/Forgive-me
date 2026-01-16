@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forgive Me</title>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+
+    button {
+      padding: 20px 40px;
+      font-size: 22px;
+      border: none;
+      border-radius: 12px;
+      background-color: red;
+      color: white;
+      cursor: pointer;
+      transition: background-color 0.4s ease, transform 0.2s;
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body>
+
+<button id="forgiveBtn">Forgive Me 💔</button>
+
+<script>
+  let clicks = 0;
+  const button = document.getElementById("forgiveBtn");
+
+  button.addEventListener("click", () => {
+    clicks++;
+
+    if (clicks >= 25) {
+      button.style.backgroundColor = "green";
+      button.textContent = "I love you 💚";
+    } else {
+      button.textContent = `Forgive Me 🥺 (${clicks}/25)`;
+    }
+  });
+</script>
+
+</body>
+</html>
